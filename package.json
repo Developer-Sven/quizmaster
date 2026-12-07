@@ -51,12 +51,12 @@
     "loadtest": "node scripts/loadtest/run.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "@types/node": "24.19.2",
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
     "tsx": "4.23.15",
-    "turbo": "2.11.11",
+    "turbo": "2.11.13",
     "typescript": "7.0.2",
-    "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
   }
 }
